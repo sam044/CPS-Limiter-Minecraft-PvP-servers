@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+*.iml
+*.ipr
+*.iws
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# JAR files in libs (user should add their own)
+# Uncomment if you want to ignore libs folder:
+# libs/*.jar
+

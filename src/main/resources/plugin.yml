@@ -1,0 +1,22 @@
+name: CpsLimiter
+version: 1.0.0
+main: com.yourname.cpslimiter.CpsLimiterPlugin
+api-version: 1.7
+author: YourName
+description: CPS limiter anticheat for Minecraft 1.7.10
+website: https://example.com
+
+depend: []
+softdepend: [ProtocolLib]
+
+commands:
+  cpslimiter:
+    description: Manage CPS limiter settings
+    usage: /<command> [reload]
+    permission: cpslimiter.admin
+
+permissions:
+  cpslimiter.admin:
+    description: Allows access to CPS limiter admin commands
+    default: op
+

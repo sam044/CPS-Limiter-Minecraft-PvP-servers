@@ -1,0 +1,28 @@
+# CPS Limiter Configuration
+
+# Enable the event-based CPS limiter (uses PlayerInteractEvent)
+event-based:
+  enabled: true
+  
+# Enable the packet-based CPS limiter (uses ProtocolLib, more accurate)
+# Requires ProtocolLib to be installed
+packet-based:
+  enabled: false
+
+# Maximum clicks per second allowed
+cps-limit: 15
+
+# Time window in milliseconds for calculating CPS (1000ms = 1 second)
+cps-window: 1000
+
+# Messages
+messages:
+  # Message shown when player exceeds CPS limit
+  cps-exceeded: "&cYou are clicking above 15 CPS"
+  
+  # Message shown when plugin is reloaded
+  reload-success: "&aCPS Limiter reloaded successfully!"
+  
+  # Message shown when reload fails
+  reload-error: "&cError reloading config!"
+
